@@ -1,5 +1,5 @@
 ---
-name: windows-dev-experience
+name: win-fix-skill
 description: >
   Automatically handle Windows platform issues for AI coding agents. Triggers when:
   - Shell commands fail on Windows (grep, find, sed, awk, etc.)
