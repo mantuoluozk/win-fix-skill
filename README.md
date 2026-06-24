@@ -44,25 +44,15 @@
 
 ## 📦 安装
 
-### 方法 1：Git 克隆（推荐）
+直接告诉 Agent：
+
+> 请帮我安装 github.com/mantuoluozk/win-fix-skill
+
+或者手动克隆：
 
 ```bash
-# 克隆到 skill 目录
 git clone https://github.com/mantuoluozk/win-fix-skill.git ~/.codex/skills/
-
-# 或者克隆到指定目录
-git clone https://github.com/mantuoluozk/win-fix-skill.git C:\path\to\skills\win-fix-skill
 ```
-
-### 方法 2：下载 ZIP
-
-1. 访问 https://github.com/mantuoluozk/win-fix-skill
-2. 点击 Code → Download ZIP
-3. 解压到 skill 目录
-
-### 方法 3：手动复制
-
-将整个 `win-fix-skill` 文件夹复制到你的 skill 目录。
 
 ## 🚀 使用方法
 
