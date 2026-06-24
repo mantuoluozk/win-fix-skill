@@ -35,9 +35,9 @@
 
 | 工具 | 支持状态 |
 |------|---------|
+| [MiMo Code](https://github.com/XiaomiMiMo/MiMo-Code) | ✅ 完全支持 |
+| [OpenCode](https://github.com/anomalyco/opencode) | ✅ 完全支持 |
 | Claude Code | ✅ 完全支持 |
-| MiMo Code | ✅ 完全支持 |
-| Open Code | ✅ 完全支持 |
 | Cursor | ✅ 基础支持 |
 | Copilot | ✅ 基础支持 |
 | 其他 AI 编码工具 | ✅ 通用兼容 |
