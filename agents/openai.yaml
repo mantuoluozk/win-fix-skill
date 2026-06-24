@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows Dev Experience"
+  short_description: "Improve AI coding agent experience on Windows without WSL"
+  default_prompt: "Help me fix Windows-specific issues with AI coding agents like Claude Code, MiMo Code, or Open Code"
